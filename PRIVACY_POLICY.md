@@ -19,8 +19,13 @@
 * Загрузки общедоступных биржевых котировок ценных бумаг и календаря корпоративных событий с Информационно-статистического сервера Московской Биржи (MOEX ISS API: `iss.moex.com`).
 При выполнении сетевых запросов никакие персональные или идентификационные данные пользователя не передаются.
 
-### 4. Аналитика и реклама
-Приложение не содержит сторонних рекламных модулей (ad networks) и скрытых трекеров активности пользователя.
+### 4. Реклама и сторонние SDK
+Для поддержания бесплатного доступа к Приложению используется партнёрский модуль **Рекламной сети Яндекса (Yandex Mobile Ads SDK)**. Для показа рекламы, оценки её эффективности и предотвращения мошенничества данный SDK может автоматически обрабатывать и передавать по защищённому соединению (HTTPS/TLS) обезличенные технические данные:
+* рекламные и аппаратные идентификаторы устройства (Google Advertising ID / Huawei OAID / Android ID);
+* IP-адрес и базовые технические характеристики устройства (модель, версия ОС, язык);
+* события взаимодействия с рекламными объявлениями (показы, клики) и техническую диагностику работы рекламного модуля.
+
+Политика конфиденциальности Яндекса доступна по адресу: https://yandex.ru/legal/confidential/
 
 ### 5. Права пользователя в отношении конфиденциальности (Права субъекта данных)
 В соответствии с законодательством о защите персональных данных, каждый пользователь Приложения обладает следующими правами:
@@ -57,8 +62,13 @@ The Application uses internet connectivity exclusively for:
 * Fetching public market quotes, stock prices, and corporate event calendars from the Information & Statistical Server of the Moscow Exchange (MOEX ISS API: `iss.moex.com`).
 No personal or identifiable user information is sent during these network requests.
 
-### 4. Third-Party Analytics and Ads
-The Application does not include third-party advertising tracking SDKs or hidden user analytics networks.
+### 4. Advertising and Third-Party SDKs
+To keep the App free to use, it integrates the third-party **Yandex Mobile Ads SDK** (Yandex Advertising Network). To deliver advertisements, measure ad performance, and prevent fraud, this SDK may automatically process and transmit pseudonymized technical data over a secure connection (HTTPS/TLS):
+* advertising and device identifiers (Google Advertising ID / Huawei OAID / Android ID);
+* IP address and basic technical device specifications (device model, OS version, language);
+* ad interaction events (impressions, clicks) and technical diagnostics of the advertising module.
+
+Yandex's Privacy Policy is available at: https://yandex.com/legal/confidential/
 
 ### 5. User Privacy Rights
 In compliance with data protection regulations, every user has the following rights:
